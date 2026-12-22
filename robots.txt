@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://writer0124.github.io/nightpages/sitemap.xml
