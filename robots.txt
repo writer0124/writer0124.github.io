@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nightpages.hk/sitemap.xml
+Sitemap: https://writer0124.github.io/nightpages/sitemap.xml
